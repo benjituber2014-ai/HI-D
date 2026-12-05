@@ -1,3 +1,11 @@
 Print ("Hello World")
 
 Print ("I wonder why I ended up trapped here")
+
+Print ("How are you??")
+
+Print ("...")
+
+Print ("God...")
+
+Print ("Scream* (glitch)")
