@@ -1,11 +1,12 @@
-Print ("Hello World")
+Print (" ")
 
-Print ("I wonder why I ended up trapped here")
+Print (" ")
 
-Print ("How are you??")
+Print (" ")
 
 Print ("...")
 
 Print ("God...")
 
-Print ("Scream* (glitch)")
+Print ("I’m glad you’re dead...")
+
